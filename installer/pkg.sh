@@ -1,7 +1,7 @@
 #!/bin/sh -xu
 
 
-PACKAGE_VERSION=5.3.0
+PACKAGE_VERSION=5.3.1
 
 
 if [ $(uname -m) = arm64 ]; then
